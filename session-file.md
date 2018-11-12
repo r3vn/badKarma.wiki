@@ -1,4 +1,5 @@
-The Session file is a sqlite database, it contains all the information gained during the activity, real-time updated it can be exported or/and imported from badKarma's GUI.
-By default the database is located inside the "/tmp" directory, this means that you have to save it in a different location before rebooting your computer. 
+The Session file is a sqlite database, contains all the information gained during the activity, real-time updated.
 
-Inside the database there are four tables: hosts, ports, activity_log and notes.
+By default the session file is located inside the "/tmp" directory, it can be stored under a different location or imported from badkarma's main menu.
+
+Inside the session file there are four tables: hosts, ports, activity_log and notes.
